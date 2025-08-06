@@ -1,0 +1,10 @@
+[package]
+name = "hello_world_project"
+version = "0.0.1"
+published-at = "0x42"
+
+[addresses]
+hello_world = "0x42"
+
+[dependencies]
+Sui = { local = "/Users/efekanyilmaz/sui/crates/sui-framework/packages/sui-framework" }
